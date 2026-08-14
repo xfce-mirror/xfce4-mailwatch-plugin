@@ -9,7 +9,7 @@
 # Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2020,2024
 # Fabio Riga <usul@aruba.it>, 2007
 # oblo <oblomov78@hotmail.com>, 2015
-# Vincenzo Reale <vinx.reale@gmail.com>, 2020
+# Vincenzo Reale <smart2128vr@gmail.com>, 2020
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
