@@ -1054,7 +1054,7 @@ imap_populate_folder_tree_nodes_rec(XfceMailwatchIMAPMailbox *imailbox,
     GNode *n;
     IMAPFolderData *fdata = node->data;
     
-    if(!g_ascii_strcasecmp(fdata->folder_name, "inbox"))
+    if(g_ascii_strcasecmp(fdata->folder_name, "inbox") == 0)
         gtk_tree_store_prepend(imailbox->ts, &itr, parent);
     else
         gtk_tree_store_append(imailbox->ts, &itr, parent);
@@ -1849,7 +1849,7 @@ imap_restore_param_list(XfceMailwatchMailbox *mailbox, GList *params)
         for(l = params; l; l = l->next) {
             XfceMailwatchParam *param = l->data;
             
-            if(!strncmp(param->key, "newmail_box_", 12)) {
+            if(strncmp(param->key, "newmail_box_", 12) == 0) {
                 gint box_index = atoi(param->key + 12);
                 if(box_index >= n_newmail_boxes)
                     continue;

@@ -139,7 +139,7 @@ mbox_check_mail( XfceMailwatchMboxMailbox *mbox )
             p[nl] = 0;
             
             if ( !in_header ) {
-                if ( !strncmp( p, "From ", 5 ) ) {
+                if ( strncmp( p, "From ", 5 ) == 0 ) {
                     in_header = TRUE;
                     cur_new = TRUE;
                 }
@@ -152,14 +152,14 @@ mbox_check_mail( XfceMailwatchMboxMailbox *mbox )
                         num_new++;
                     }
                 }
-                else if ( !strncmp( p, "Status: ", 8 ) ) {
+                else if ( strncmp( p, "Status: ", 8 ) == 0 ) {
                     gchar       *q = p + 8;
                     if ( strchr( q, 'R' ) || strchr( q, 'O' ) ) {
                         cur_new = FALSE;
                     }
                 }
-                else if ( !strncmp( p, "X-Mozilla-Status: ", 18 ) ) {
-                    if ( strncmp( p + 18, "0000", 4 ) ) {
+                else if ( strncmp( p, "X-Mozilla-Status: ", 18 ) == 0 ) {
+                    if ( strncmp( p + 18, "0000", 4 ) != 0 ) {
                         cur_new = FALSE;
                     }
                 }

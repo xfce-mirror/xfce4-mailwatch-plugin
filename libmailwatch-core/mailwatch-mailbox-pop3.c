@@ -149,13 +149,13 @@ pop3_recv_command(XfceMailwatchPOP3Mailbox *pmailbox,
         DBG("got line: %s", bin > 0 ? buf+tot : "(nada)");
         if(bin <= 0)
             return -1;
-        if(!strncmp(buf+tot, "-ERR", 4))
+        if(strncmp(buf+tot, "-ERR", 4) == 0)
             return -1;
 
         if(multiline && got_ok) {
             if(strcmp(buf+tot, ".\n") == 0)
                 return tot + bin;
-        } else if(!strncmp(buf+tot, "+OK", 3)) {
+        } else if(strncmp(buf+tot, "+OK", 3) == 0) {
             if(!multiline)
                 return tot + bin;
             got_ok = TRUE;
