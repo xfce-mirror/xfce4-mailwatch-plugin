@@ -1276,7 +1276,11 @@ mailwatch_show_about(XfcePanelPlugin *plugin,
                             "Pasi Orovuo pasi.ov@gmail.com Developer",
                             NULL };
 
+#if LIBXFCE4PANEL_CHECK_VERSION(4, 21, 4)
+    xfce_panel_gtk_show_about_dialog(
+#else
     gtk_show_about_dialog(NULL,
+#endif
                           "logo-icon-name", "xfce-newmail",
                           "program-name", _("Xfce4 Mailwatch Plugin"),
                           "license", xfce_get_license_text (XFCE_LICENSE_TEXT_GPL),
