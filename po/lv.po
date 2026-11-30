@@ -221,7 +221,7 @@ msgstr "IMAP spraudnis var savienoties ar attālu pasta serveri, kas atbalsta IM
 #: libmailwatch-core/mailwatch-mailbox-mh.c:399
 #, c-format
 msgid "Failed to get status of file %s: %s"
-msgstr "Neizdevās iegūt faila %s statusu: %s"
+msgstr "Neizdevās iegūt datnes %s statusu: %s"
 
 #: libmailwatch-core/mailwatch-mailbox-maildir.c:98
 #, c-format
@@ -254,11 +254,11 @@ msgstr "Maildir spraudnis var uzraudzīt jaunas vēstules lokālā maildir tipa 
 
 #: libmailwatch-core/mailwatch-mailbox-mbox.c:367
 msgid "Mbox _Filename:"
-msgstr "Mbox _faila nosaukums:"
+msgstr "Mbox _datnes nosaukums:"
 
 #: libmailwatch-core/mailwatch-mailbox-mbox.c:373
 msgid "Select mbox file"
-msgstr "Izvēlieties mbox failu"
+msgstr "Izvēlieties mbox datni"
 
 #: libmailwatch-core/mailwatch-mailbox-mbox.c:472
 msgid "Local Mbox spool"
@@ -271,13 +271,13 @@ msgstr "Mbox spraudnis pārrauga jaunas vēstules lokālā mbox tipa pasta krāj
 #: libmailwatch-core/mailwatch-mailbox-mh.c:237
 #, c-format
 msgid "Malformed line %s in %s ignored."
-msgstr "Nepareizi formēta rinda %s failā %s ignorēta."
+msgstr "Nepareizi formēta rinda %s datnē %s ignorēta."
 
 #: libmailwatch-core/mailwatch-mailbox-mh.c:577
 msgid ""
 "The configuration of this plugin is read from\n"
 "the default mh maildir profile file ~/.mh_profile"
-msgstr "Šī spraudņa konfigurācija tiek nolasīta no\nnoklusējuma mh maildir profila faila ~/.mh_profile"
+msgstr "Šī spraudņa konfigurācija tiek nolasīta no\nnoklusējuma mh maildir profila datnes ~/.mh_profile"
 
 #: libmailwatch-core/mailwatch-mailbox-mh.c:679
 msgid "Local MH mail folder"
@@ -370,7 +370,7 @@ msgstr "Buferis nav pietiekami liels, lai ietilptu visa rinda (%s < %d)"
 #: libmailwatch-core/mailwatch.c:325 libmailwatch-core/mailwatch.c:326
 #, c-format
 msgid "Unable to write config file '%s'"
-msgstr "Neizdevās rakstīt konfigurācijas failu „%s”"
+msgstr "Neizdevās rakstīt konfigurācijas datni „%s”"
 
 #: libmailwatch-core/mailwatch.c:390 libmailwatch-core/mailwatch.c:392
 #, c-format
@@ -378,7 +378,7 @@ msgid ""
 "Unable to set permissions on config file '%s'.  If this file contains "
 "passwords or other sensitive information, it may be readable by others on "
 "your system."
-msgstr "Neizdevās iestatīt konfigurācijas faila „%s” atļaujas.  Ja šajā failā ir paroles vai cita sensitīva informācija, to var nolasīt citi sistēmas lietotāji."
+msgstr "Neizdevās iestatīt konfigurācijas datnes „%s” atļaujas.  Ja šajā datnē ir paroles vai cita sensitīva informācija, to var nolasīt citi sistēmas lietotāji."
 
 #: libmailwatch-core/mailwatch.c:610
 msgid "This mailbox type does not require any configuration settings."
