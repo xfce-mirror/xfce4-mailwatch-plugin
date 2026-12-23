@@ -1,3 +1,40 @@
+1.4.1 (2026-12-23)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- gobject-linter: Fix strcmp_explicit_comparison
+- Use xfce_panel_gtk_show_about_dialog if available
+- I18n: Update po/LINGUAS list
+- scan-build: Fix deadcode.DeadStores
+- gcc-analyzer: Fix -Wanalyzer-fd-leak
+- gcc-analyzer: Fix -Wanalyzer-null-dereference
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix memleak
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix knownConditionTrueFalse
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_g_steal_pointer
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix use_clear_functions
+- build: Bump min required versions
+- I18n: Update po/LINGUAS list
+- Track icon theme change
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- I18n: Update po/LINGUAS list
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Albanian, Arabic, Basque, Belarusian, Bulgarian, Catalan, Chinese
+  (China), Chinese (Taiwan), Croatian, Czech, Danish, Dutch, English
+  (Australia), English (Canada), English (United Kingdom), Estonian,
+  Finnish, French, Galician, Georgian, German, Greek, Hebrew,
+  Hungarian, Icelandic, Indonesian, Italian, Japanese, Kazakh, Korean,
+  Lao, Latvian, Lithuanian, Malay, Norwegian Bokmål, Occitan (post
+  1500), Polish, Portuguese, Portuguese (Brazil), Romanian, Russian,
+  Serbian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish,
+  Ukrainian, Urdu, Urdu (Pakistan), Uyghur, Vietnamese
+
 1.4.0 (2025-05-20)
 =====
 Meson has been added as a build system in this release, and the
