@@ -322,7 +322,7 @@ xfce_mailwatch_save_config(XfceMailwatch *mailwatch)
     if(!rcfile) {
         xfce_mailwatch_log_message(mailwatch, NULL, XFCE_MAILWATCH_LOG_WARNING,
     	        _("Unable to write config file '%s'"), config_file);
-        g_critical(_("Unable to write config file '%s'"), config_file);
+        g_critical("Unable to write config file '%s'", config_file);
         g_free(config_file);
         return FALSE;
     }
@@ -388,7 +388,7 @@ xfce_mailwatch_save_config(XfceMailwatch *mailwatch)
         xfce_mailwatch_log_message(mailwatch, NULL, XFCE_MAILWATCH_LOG_WARNING,
                 _("Unable to set permissions on config file '%s'.  If this file contains passwords or other sensitive information, it may be readable by others on your system."),
                 config_file);
-        g_critical(_("Unable to set permissions on config file '%s'.  If this file contains passwords or other sensitive information, it may be readable by others on your system."), config_file);
+        g_critical("Unable to set permissions on config file '%s'.  If this file contains passwords or other sensitive information, it may be readable by others on your system.", config_file);
     }
     
     g_free(config_file);
