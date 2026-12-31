@@ -1,0 +1,603 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-mailwatch-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:07+0200\n"
+"PO-Revision-Date: 2013-07-03 19:03+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:204
+#: libmailwatch-core/mailwatch-mailbox-imap.c:391
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:304
+#, c-format
+msgid "TLS handshake failed: %s"
+msgstr "Initium coniūnctiōnis TLS nōn successit: %s"
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:256
+#, c-format
+msgid ""
+"Received HTTP response code %d.  The most likely reason for this is that "
+"your GMail username or password is incorrect."
+msgstr "Cōdex respōnsī HTTP %d acceptus est. Probābiliter nōmen ūsōris GMail aut tesseram tuam perperam indicāvistī."
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:262
+#, c-format
+msgid ""
+"Received HTTP response code %d, which should be 200.  There may be a problem"
+" with GMail's servers, or they have incompatibly changed their "
+"authentication method or location of the new messages feed."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:395
+#: libmailwatch-core/mailwatch-mailbox-imap.c:727
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:175
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:221
+#: libmailwatch-core/mailwatch-mailbox-mh.c:483
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:544
+msgid "Previous thread hasn't exited yet, not checking mail this time."
+msgstr "Fīlum prius nōndum fīnītum est; hāc vice epistulae nōn inspiciuntur."
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:536
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1726
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:861
+msgid "_Username:"
+msgstr "_Nōmen ūsōris:"
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:556
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1746
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:881
+msgid "_Password:"
+msgstr "_Tessera:"
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:577
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1789
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:915
+msgid "Check for _new messages every"
+msgstr "Inspecta prō _novis epistulis omni"
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:592
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1803
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:370
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:408
+#: libmailwatch-core/mailwatch-mailbox-mh.c:601
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:929
+msgid "minute(s)."
+msgstr "minuta(s)."
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:669
+msgid "Remote GMail Mailbox"
+msgstr "Capsa epistulārum remōta Gmail"
+
+#: libmailwatch-core/mailwatch-mailbox-gmail.c:670
+msgid ""
+"The GMail plugin can connect to Google's mail service and securely retrieve "
+"the number of new messages."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:278
+msgid ""
+"Secure IMAP is not available, and the IMAP server does not support plaintext"
+" logins."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:329
+#: libmailwatch-core/mailwatch-mailbox-imap.c:362
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:238
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:280
+msgid ""
+"Authentication failed.  Perhaps your username or password is incorrect?"
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:425
+msgid "STARTTLS security was requested, but this server does not support it."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1135
+msgid "Failed to get folder list"
+msgstr "Indicem directōriī capere nōn potuit"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1280
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1501
+msgid "Please wait..."
+msgstr "Quaesō exspectā..."
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1386
+msgid "Error"
+msgstr "Error"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1387
+msgid "No server or username is set."
+msgstr "Servītor aut nōmen ūsōris nōn constitūit."
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1388
+msgid ""
+"The folder list cannot be retrieved until a server, username, and probably "
+"password are set.  Also be sure to check any security settings in the "
+"Advanced dialog."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1392
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1399
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1587
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:745
+#: libmailwatch-core/mailwatch.c:626 libmailwatch-core/mailwatch.c:662
+#: panel-plugin/mailwatch-plugin.c:497 panel-plugin/mailwatch-plugin.c:797
+#: panel-plugin/mailwatch-plugin.c:1088
+msgid "_Close"
+msgstr "_Claude"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1397
+msgid "Set New Mail Folders"
+msgstr "Constitue novum directōrium epistulārum"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1411
+msgid "New Mail Folders"
+msgstr "Nova directōria epistulārum"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1490
+msgid "_Refresh"
+msgstr "Renovā"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1584
+msgid "Advanced IMAP Options"
+msgstr "P_rōvectae Optionēs IMAP"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1597
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:755
+msgid "Connection"
+msgstr "Coniūnctiō"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1606
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:764
+msgid "Use unsecured connection"
+msgstr "Adhibe connectiōnem nōn tūtam"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1607
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:765
+msgid "Use SSL/TLS on alternate port"
+msgstr "Adhibe SSL/TLS in aliā portā"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1608
+msgid "Use SSL/TLS via STARTTLS"
+msgstr "Adhibe SSL/TLS per STARTTLS"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1624
+msgid "Use non-standard IMAP _port:"
+msgstr "Adhibe _portam IMAP nōn normālem:"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1654
+msgid "Folders"
+msgstr "Directōria"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1662
+msgid "IMAP server _directory:"
+msgstr "directōrium IMAP servītori:"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1692
+msgid "IMAP Server"
+msgstr "IMAP servitor"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1706
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:841
+msgid "_Mail server:"
+msgstr "servitor epistulārum:"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1767
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:902
+msgid "_Advanced..."
+msgstr "P_rōvectae..."
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1776
+msgid "New mail _folders..."
+msgstr "_Nova directōria epistulārum..."
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1966
+msgid "Remote IMAP Mailbox"
+msgstr "Capsa epistulārum remōta IMAP"
+
+#: libmailwatch-core/mailwatch-mailbox-imap.c:1967
+msgid ""
+"The IMAP plugin can connect to a remote mail server that supports the IMAP "
+"protocol, optionally using SSL for link protection."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:89
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:91
+#: libmailwatch-core/mailwatch-mailbox-mh.c:388
+#: libmailwatch-core/mailwatch-mailbox-mh.c:399
+#, c-format
+msgid "Failed to get status of file %s: %s"
+msgstr "Statum plicae %s capere nōn potuit: %s"
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:98
+#, c-format
+msgid "%s is not a directory. Is %s really a valid maildir?"
+msgstr "%s directōrium nōn est. Estne %s valida maildir?"
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:331
+msgid "Maildir _Path:"
+msgstr "Maildir _Iter:"
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:336
+msgid "Select Maildir Folder"
+msgstr "Sēlige dīrectōrium Maildir"
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:354
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:391
+#: libmailwatch-core/mailwatch-mailbox-mh.c:586
+msgid "_Interval:"
+msgstr "_Intervallum:"
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:448
+msgid "Local Maildir Spool"
+msgstr "Capsa epistulārum locālis Maildir"
+
+#: libmailwatch-core/mailwatch-mailbox-maildir.c:449
+msgid ""
+"The Maildir plugin can watch a local maildir-style mail spool for new "
+"messages."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:367
+msgid "Mbox _Filename:"
+msgstr "Mbox _nōmen plicae:"
+
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:373
+msgid "Select mbox file"
+msgstr "Sēlige plicam mbox"
+
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:472
+msgid "Local Mbox spool"
+msgstr "Capsa epistulārum locālis Mbox"
+
+#: libmailwatch-core/mailwatch-mailbox-mbox.c:473
+msgid "Mbox plugin watches a local mbox-type mail spool for new messages."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-mh.c:237
+#, c-format
+msgid "Malformed line %s in %s ignored."
+msgstr "Invalida linea %s in %s ignōta est."
+
+#: libmailwatch-core/mailwatch-mailbox-mh.c:577
+msgid ""
+"The configuration of this plugin is read from\n"
+"the default mh maildir profile file ~/.mh_profile"
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-mh.c:679
+msgid "Local MH mail folder"
+msgstr "Locale directōrium epistulārum MH"
+
+#: libmailwatch-core/mailwatch-mailbox-mh.c:680
+msgid "MH plugin watches local MH folders for new mail"
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:742
+msgid "Advanced POP3 Options"
+msgstr "Prōvectae optiōnēs POP3"
+
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:766
+msgid "Use SSL/TLS via STLS"
+msgstr ""
+
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:782
+msgid "Use non-standard POP3 _port:"
+msgstr "Adhibe _portam POP3 nōn normālem:"
+
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:827
+msgid "POP3 Server"
+msgstr "Servitor POP3"
+
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:1037
+msgid "Remote POP3 Mailbox"
+msgstr "Capsa epistulārum remōta POP3"
+
+#: libmailwatch-core/mailwatch-mailbox-pop3.c:1038
+msgid ""
+"The POP3 plugin can connect to a remote mail server that supports the POP3 "
+"protocol, optionally using SSL for link protection."
+msgstr ""
+
+#: libmailwatch-core/mailwatch-net-conn.c:140
+#: libmailwatch-core/mailwatch-net-conn.c:185
+#: libmailwatch-core/mailwatch-net-conn.c:267
+#: libmailwatch-core/mailwatch-net-conn.c:608
+#: libmailwatch-core/mailwatch-net-conn.c:641
+#: libmailwatch-core/mailwatch-net-conn.c:704
+#: libmailwatch-core/mailwatch-net-conn.c:737
+#: libmailwatch-core/mailwatch-net-conn.c:767
+msgid "Operation aborted"
+msgstr "Operātiō abruptum"
+
+#: libmailwatch-core/mailwatch-net-conn.c:415
+#, c-format
+msgid "Could not find host \"%s\": %s"
+msgstr "Hospes \"%s\" invenīrī nōn potuit: %s"
+
+#: libmailwatch-core/mailwatch-net-conn.c:499
+#, c-format
+msgid "Failed to connect to server \"%s\": %s"
+msgstr "Ad servitorem \"%s\" coniungare nōn potuit: %s"
+
+#: libmailwatch-core/mailwatch-net-conn.c:559
+msgid "Not compiled with SSL/TLS support"
+msgstr "Sine subsidiō SSL/TLS compilātum est"
+
+#: libmailwatch-core/mailwatch-net-conn.c:615
+#, c-format
+msgid "Failed to send encrypted data: %s"
+msgstr "Data cryptāta miti nōn potuērunt: %s"
+
+#: libmailwatch-core/mailwatch-net-conn.c:648
+#, c-format
+msgid "Failed to send data: %s"
+msgstr "Data mittere nōn potuit: %s"
+
+#: libmailwatch-core/mailwatch-net-conn.c:744
+#, c-format
+msgid "Failed to receive encrypted data: %s"
+msgstr "Data cryptāta accipī nōn potuērunt: %s"
+
+#: libmailwatch-core/mailwatch-net-conn.c:774
+#, c-format
+msgid "Failed to receive data: %s"
+msgstr "Data accipere nōn potuit: %s"
+
+#: libmailwatch-core/mailwatch-net-conn.c:872
+msgid "Canceling read: read too many bytes without a newline"
+msgstr ""
+
+#: libmailwatch-core/mailwatch-net-conn.c:882
+#, c-format
+msgid "Buffer is not large enough to hold a full line (%s < %d)"
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:325 libmailwatch-core/mailwatch.c:326
+#, c-format
+msgid "Unable to write config file '%s'"
+msgstr "Plica configurātiōnis '%s' scrībere nōn potuit"
+
+#: libmailwatch-core/mailwatch.c:390 libmailwatch-core/mailwatch.c:392
+#, c-format
+msgid ""
+"Unable to set permissions on config file '%s'.  If this file contains "
+"passwords or other sensitive information, it may be readable by others on "
+"your system."
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:610
+msgid "This mailbox type does not require any configuration settings."
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:619 libmailwatch-core/mailwatch.c:761
+#: panel-plugin/mailwatch-plugin.c:851 panel-plugin/mailwatch-plugin.c:857
+#: panel-plugin/mailwatch-plugin.c:1009
+msgid "_Cancel"
+msgstr "_Rescinde"
+
+#: libmailwatch-core/mailwatch.c:620 libmailwatch-core/mailwatch.c:762
+#: panel-plugin/mailwatch-plugin.c:852 panel-plugin/mailwatch-plugin.c:858
+msgid "_OK"
+msgstr "_Satis"
+
+#: libmailwatch-core/mailwatch.c:641
+msgid "Mailbox _Name:"
+msgstr "Capsa epistulārum _Nōmen:"
+
+#: libmailwatch-core/mailwatch.c:659
+msgid "Mailwatch"
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:660
+msgid "Mailbox name required."
+msgstr "Capsa epistulārum nōmina requirit."
+
+#: libmailwatch-core/mailwatch.c:661
+msgid "Please enter a name for the mailbox."
+msgstr "Scribē nōmen pro capsā epistulārum."
+
+#: libmailwatch-core/mailwatch.c:703
+#, c-format
+msgid "Edit Mailbox: %s"
+msgstr "Mūta capsam epistulārum: %s"
+
+#: libmailwatch-core/mailwatch.c:759
+msgid "Select Mailbox Type"
+msgstr "Sēlige genera capsae epistulārum"
+
+#: libmailwatch-core/mailwatch.c:773
+msgid "Select a mailbox type.  A description of the type will appear below."
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:826
+msgid "Add New Mailbox"
+msgstr "Adde novam capsam epistulārum"
+
+#: libmailwatch-core/mailwatch.c:886
+msgid "Remove Mailbox"
+msgstr "Removē capsās epistulārum"
+
+#: libmailwatch-core/mailwatch.c:887
+msgid "Are you sure?"
+msgstr "Certusne es?"
+
+#: libmailwatch-core/mailwatch.c:888
+msgid "Removing a mailbox will discard all settings, and cannot be undone."
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:890
+msgid "Cancel"
+msgstr "Rescinde"
+
+#: libmailwatch-core/mailwatch.c:891
+msgid "Remove"
+msgstr "Removē"
+
+#: libmailwatch-core/mailwatch.c:955
+msgid "Mailboxes"
+msgstr ""
+
+#: libmailwatch-core/mailwatch.c:1009
+msgid "_Add"
+msgstr "_Adde"
+
+#: libmailwatch-core/mailwatch.c:1018
+msgid "_Remove"
+msgstr "_Removē"
+
+#: libmailwatch-core/mailwatch.c:1030
+msgid "_Edit"
+msgstr "_Mūtā"
+
+#: panel-plugin/mailwatch-plugin.c:173 panel-plugin/mailwatch-plugin.c:512
+msgid "No new mail"
+msgstr "Nūlla nova epistula"
+
+#: panel-plugin/mailwatch-plugin.c:192
+#, c-format
+msgid "You have %d new message:"
+msgid_plural "You have %d new messages:"
+msgstr[0] "%d novam epistulam habes:"
+msgstr[1] "%d novās epistulās habes:"
+
+#: panel-plugin/mailwatch-plugin.c:494
+msgid "Xfce Mailwatch"
+msgstr "Xfce Mailwatch"
+
+#: panel-plugin/mailwatch-plugin.c:495
+msgid "The mailwatch applet cannot be added to the panel."
+msgstr ""
+
+#: panel-plugin/mailwatch-plugin.c:496
+msgid ""
+"It is possible that your version of GLib does not have threads support."
+msgstr ""
+
+#: panel-plugin/mailwatch-plugin.c:726
+msgid "Mailwatch log"
+msgstr "Ācta Mailwatch"
+
+#: panel-plugin/mailwatch-plugin.c:789
+msgid "C_lear"
+msgstr "P_urgā"
+
+#: panel-plugin/mailwatch-plugin.c:849 panel-plugin/mailwatch-plugin.c:855
+msgid "Select Icon"
+msgstr "Sēlige īcōnem"
+
+#: panel-plugin/mailwatch-plugin.c:902 panel-plugin/mailwatch-plugin.c:1173
+msgid "_Normal"
+msgstr "_Normālis"
+
+#: panel-plugin/mailwatch-plugin.c:907
+msgid "Ne_w mail"
+msgstr "No_va Epistula"
+
+#: panel-plugin/mailwatch-plugin.c:957
+msgid "Failed to open web browser for online documentation"
+msgstr "Nāvigātrum prō documentīs interrētis aperīrī nōn potuit"
+
+#: panel-plugin/mailwatch-plugin.c:1005
+msgid "Online Documentation"
+msgstr "Documenta interrētis"
+
+#: panel-plugin/mailwatch-plugin.c:1006
+msgid "Do you want to read the manual online?"
+msgstr "Vīsne legere librum ūsōris in interrētī?"
+
+#: panel-plugin/mailwatch-plugin.c:1007
+msgid ""
+"You will be redirected to the documentation website where the help pages are"
+" maintained."
+msgstr "Ad situm documentātiōnis, ubi pāginae auxiliī servantur, redirigēris."
+
+#: panel-plugin/mailwatch-plugin.c:1010
+msgid "_Read Online"
+msgstr "_Lege in interrētī"
+
+#: panel-plugin/mailwatch-plugin.c:1014
+msgid "_Always go directly to the online documentation"
+msgstr "_Semper statim ad documenta interrētis ī"
+
+#: panel-plugin/mailwatch-plugin.c:1056 panel-plugin/mailwatch.desktop.in:5
+msgid "Mail Watcher"
+msgstr "Inspector epistulārum"
+
+#: panel-plugin/mailwatch-plugin.c:1076
+msgid "_Help"
+msgstr "Au_xilium"
+
+#. External programs.
+#: panel-plugin/mailwatch-plugin.c:1101
+msgid "External Programs"
+msgstr "Externa programma"
+
+#: panel-plugin/mailwatch-plugin.c:1109
+msgid "Run _on click:"
+msgstr "Exsequere _in premit:"
+
+#: panel-plugin/mailwatch-plugin.c:1122
+msgid "Run on first new _message:"
+msgstr "Exsequere in primā novā epistulā:"
+
+#: panel-plugin/mailwatch-plugin.c:1135
+msgid "Run on _each change of new message count:"
+msgstr ""
+
+#. Icons.
+#: panel-plugin/mailwatch-plugin.c:1149
+msgid "Icons"
+msgstr "Īcōnēs"
+
+#: panel-plugin/mailwatch-plugin.c:1192
+msgid "Ne_w Mail"
+msgstr "No_va Epistula"
+
+#. Log
+#: panel-plugin/mailwatch-plugin.c:1199
+msgid "Log"
+msgstr "Ācta"
+
+#: panel-plugin/mailwatch-plugin.c:1208
+msgid "Log _lines:"
+msgstr "_lineae ācti:"
+
+#: panel-plugin/mailwatch-plugin.c:1220
+msgid "_View Log..."
+msgstr "_Inspecta ācta..."
+
+#: panel-plugin/mailwatch-plugin.c:1229
+msgid "Show log _status in icon"
+msgstr "Ostende ācta statūs in īcōnem"
+
+#: panel-plugin/mailwatch-plugin.c:1286
+msgid "Xfce4 Mailwatch Plugin"
+msgstr "Insertum Xfce Mailwatch"
+
+#: panel-plugin/mailwatch-plugin.c:1289
+msgid "A featureful mail-checker applet for the Xfce Panel"
+msgstr ""
+
+#: panel-plugin/mailwatch-plugin.c:1420
+msgid "Update Now"
+msgstr "Renovā nunc"
+
+#: panel-plugin/mailwatch-plugin.c:1422
+msgid "View Log..."
+msgstr "Inspecta ācta..."
+
+#: panel-plugin/mailwatch.desktop.in:6
+msgid "Check mail from multiple mailboxes"
+msgstr "Inspecta epistulās ex multis capsis epistulārum"
